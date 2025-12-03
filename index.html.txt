@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IdeaRegalo Smart</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0; padding: 0;
+        background: #f7f7f7;
+        color: #333;
+        text-align: center;
+    }
+    header {
+        background: #ff6363;
+        padding: 30px 15px;
+        color: white;
+        font-size: 26px;
+        font-weight: bold;
+    }
+    .box {
+        background: white;
+        width: 90%;
+        max-width: 450px;
+        margin: 25px auto;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .btn {
+        display: inline-block;
+        padding: 15px 20px;
+        background: #ff6363;
+        color: white;
+        text-decoration: none;
+        font-size: 18px;
+        border-radius: 8px;
+        margin-top: 20px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    🎁 IdeaRegalo Smart
+</header>
+
+<div class="box">
+    <h2>Non sai cosa regalare?</h2>
+    <p>Abbiamo selezionato per te idee regalo utili, originali e pronte all’acquisto.</p>
+    
+    <a class="btn" href="https://amzn.eu/d/4mMI4FG" target="_blank">
+        🎁 Vedi le idee consigliate
+    </a>
+
+    <p style="margin-top:20px; font-size:14px; color:#777;">
+        (Ogni acquisto può generare una piccola commissione senza costi aggiuntivi)
+    </p>
+</div>
+
+</body>
+</html>
